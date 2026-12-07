@@ -41,12 +41,12 @@ There are basically three elements to Pwika:
 ---
 ### 1. The Illustrator Panel
 
-[illustrator-panel repository](https://github.com/acswift/pwika-panel)
+[pwika-panel](https://github.com/acswift/pwika-panel)
 
 This repo contains everything you need to build Pwika from scratch.
 
 ---
-### The Server Application
+### 2. The Server Application
 
 In order of use:
 
@@ -58,14 +58,14 @@ In order of use:
 5. [pwika-admin](https://github.com/acswift/pwika-admin): to install/delete/modify Pwika sites
 
 ---
-### The Sync Application
+### 3. The Sync Application
 
 Pwika Sync is a macOS application that acts as a hub for your Pwika project.
 
 [pwika-sync](https://github.com/acswift/pwika-sync)
 
 ---
-### Extras
+### 4. Extras
 
 - [Illustrator Templates](https://github.com/acswift/templates-cool-extras)
 - [Illustrator Scripts](https://github.com/acswift/scripts-presets)
