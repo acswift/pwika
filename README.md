@@ -46,16 +46,16 @@ There are basically three elements to Pwika:
 This repo contains everything you need to build Pwika from scratch.
 
 ---
-### 2. The Server Application
+### 2. The Server
 
 In order of use:
 
-1. [pwika-server](https://github.com/acswift/pwika-server): to configure a new Debian server  
-   [pwika-update](https://github.com/acswift/pwika-update): to update a Pwika server to a newer version
-2. [pwika-sites](https://github.com/acswift/pwika-sites): default sites for a new installation
-3. [pwika-cloud](https://github.com/acswift/pwika-cloud): the Pwika server application, including Pwika Cloud
-4. [pwika-animation](https://github.com/acswift/pwika-animation): the javascript animation component of Pwika Cloud
-5. [pwika-admin](https://github.com/acswift/pwika-admin): to install/delete/modify Pwika sites
+1. [pwika-server](https://github.com/acswift/pwika-server): to configure a new Debian server
+2. [pwika-cloud](https://github.com/acswift/pwika-cloud): the Pwika server application, including Pwika Cloud
+3. [pwika-admin](https://github.com/acswift/pwika-admin): to install/delete/modify Pwika sites
+4. [pwika-sites](https://github.com/acswift/pwika-sites): default sites for a new installation
+5. [pwika-update](https://github.com/acswift/pwika-update): to update a Pwika server to a newer version
+6. [pwika-animation](https://github.com/acswift/pwika-animation): the javascript animation component of Pwika Cloud
 
 ---
 ### 3. The Sync Application
