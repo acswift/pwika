@@ -1,8 +1,6 @@
 
 <!-- vim: set foldmethod=marker fmr=###,--- :-->
 
-*Updated 16 November 2026 · Toulouse*
-
 # Pwika
 
 **Pwika** is a radical new way to build websites, using the power of **Adobe Illustrator** to generate precision SVG pages.
