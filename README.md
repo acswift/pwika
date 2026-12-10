@@ -60,7 +60,7 @@ In order of use:
 
 [pwika-sync](https://github.com/acswift/pwika-sync)
 
-Pwika works by keeping a folder called `SYNC` on your computer with a folder called `SYNC` on your server.
+Pwika works by keeping a folder called `SYNC` on your computer permanently synchronized with a `SYNC` directory on your server.
 
 There are three options:
 - **Pwika Sync**, a macOS application that acts as a hub for your Pwika project
