@@ -56,11 +56,16 @@ In order of use:
 6. [pwika-animation](https://github.com/acswift/pwika-animation): the javascript animation component of Pwika Cloud
 
 ---
-### 3. The Sync Application
-
-Pwika Sync is a macOS application that acts as a hub for your Pwika project.
+### 3. Sync Options
 
 [pwika-sync](https://github.com/acswift/pwika-sync)
+
+Pwika works by keeping a folder called `SYNC` on your computer with a folder called `SYNC` on your server.
+
+There are three options:
+- **Pwika Sync**, a macOS application that acts as a hub for your Pwika project
+- **pwika-sync.sh** a bash script for macOS that provides a lightweight synching service
+- **WinSCP** for Windows users, an FTP client that monitors the `SYNC` folder and transmits changes automatically
 
 ---
 ### 4. Extras
