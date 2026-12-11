@@ -64,7 +64,7 @@ Pwika works by keeping a folder called `SYNC` on your computer permanently synch
 
 There are three options:
 - **Pwika Sync**, a macOS application that acts as a hub for your Pwika project
-- **pwika-sync.sh** a bash script for macOS that provides a lightweight synching service
+- **pwika-sync.command**, a bash script for macOS that provides a lightweight synching service
 - **WinSCP** for Windows users, an FTP client that monitors the `SYNC` folder and transmits changes automatically
 
 ---
