@@ -67,6 +67,8 @@ There are three options:
 - **pwika-sync.command**, a bash script for macOS that provides a lightweight synching service
 - **WinSCP** for Windows users, an FTP client that monitors the `SYNC` folder and transmits changes automatically
 
+![Pwika Sync's main window, with one site selected](images/sync_main.png)
+
 ---
 ### 4. Extras
 
